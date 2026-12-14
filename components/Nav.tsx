@@ -10,6 +10,7 @@ const LINKS = [
   { href: "/interview", label: "Phỏng vấn" },
   { href: "/demo", label: "Demo" },
   { href: "/cost", label: "Chi phí" },
+  { href: "/city", label: "City 3D" },
 ];
 
 export default function Nav() {
